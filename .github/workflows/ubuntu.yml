@@ -27,7 +27,7 @@ jobs:
           postgis: [3]
           release: [Debug, Release]
           os: [ubuntu-latest, ubuntu-22.04]
-          compiler: [ gcc-latest, g++-11, clang ]
+          compiler: [ gcc-latest, g++-13, clang, g++-latest ]
 
     steps:
       - uses: actions/checkout@v5
