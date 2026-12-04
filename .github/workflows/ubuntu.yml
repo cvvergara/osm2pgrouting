@@ -57,8 +57,8 @@ jobs:
       - name: Use compiler
         shell: bash
         env:
-            CC: ${{ steps.install_cc.outputs.cc }}
-            CXX: ${{ steps.install_cc.outputs.cxx }}
+          CC: ${{ steps.install_cc.outputs.cc }}
+          CXX: ${{ steps.install_cc.outputs.cxx }}
 
       - name: Install dependencies
         run: |
