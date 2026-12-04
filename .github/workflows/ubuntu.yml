@@ -26,8 +26,8 @@ jobs:
           psql: [13, 14, 15, 16, 17, 18]
           postgis: [3]
           release: [Debug, Release]
-          os: [ubuntu-latest, ubuntu-22.04]
-          compiler: [ gcc-latest, g++-13, clang, g++-latest ]
+          os: [ubuntu-latest, ubuntu-24.04, ubuntu-22.04]
+          compiler: [ gcc-latest, g++-11, g++-14, clang, g++-latest ]
 
     steps:
       - uses: actions/checkout@v5
