@@ -18,7 +18,7 @@ permissions:
 jobs:
   build:
     name: Debian postgis
-    runs-on: ubuntu-latest
+    runs-on: [ubuntu-latest, ubuntu-24.04, ubuntu-22.04]
 
     strategy:
         fail-fast: false
