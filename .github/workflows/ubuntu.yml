@@ -54,12 +54,6 @@ jobs:
         with:
           compiler: ${{ matrix.compiler }}
 
-      - name: Use compiler
-        shell: bash
-        env:
-          CC: ${{ steps.install_cc.outputs.cc }}
-          CXX: ${{ steps.install_cc.outputs.cxx }}
-
       - name: Install dependencies
         run: |
           sudo apt-get update
@@ -77,6 +71,9 @@ jobs:
             apt-cache policy libpqxx-dev
 
       - name: Configure compiler
+        env:
+          CC: ${{ steps.install_cc.outputs.cc }}
+          CXX: ${{ steps.install_cc.outputs.cxx }}
         run: |
           export PATH=/usr/lib/postgresql/${{ matrix.psql }}/bin:$PATH
           mkdir build
